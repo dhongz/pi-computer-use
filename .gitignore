@@ -55,3 +55,6 @@ Icon?
 node_modules/
 browser/node_modules/
 browser/extension/bridge-config.js
+
+# Local Pi tooling state
+.pi-smart-router/
