@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug or unexpected behavior in open-computer-use (ocu)
+description: Report a bug or unexpected behavior in pi-computer-use
 title: "[bug] "
 labels: ["bug", "triage"]
 body:
@@ -12,9 +12,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: ocu version
-      description: Output of `ocu --version`
-      placeholder: "ocu 0.1.0"
+      label: pi-computer-use version
+      description: Output of `pi-computer-use --version` (and Chrome extension version, if relevant)
+      placeholder: "pi-computer-use 0.2.0"
     validations:
       required: true
 
@@ -37,8 +37,8 @@ body:
   - type: input
     id: host
     attributes:
-      label: Host process (which app launches ocu)
-      description: e.g. Claude Code, Codex CLI, Cursor, Terminal, Ghostty…
+      label: Host process (which app launches pi-computer-use)
+      description: e.g. Pi, Claude Code, Codex CLI, Cursor, Terminal, Ghostty…
       placeholder: "Claude Code 1.0.x"
 
   - type: textarea
@@ -54,8 +54,8 @@ body:
     attributes:
       label: Reproduction steps
       placeholder: |
-        1. ocu activate --bundle-id com.google.Chrome
-        2. ocu click --bundle-id com.google.Chrome --query "Login"
+        1. pi-computer-use activate --bundle-id com.google.Chrome
+        2. pi-computer-use click --bundle-id com.google.Chrome --query "Login"
         3. …
     validations:
       required: true
@@ -65,7 +65,7 @@ body:
     attributes:
       label: Logs
       description: |
-        Output from stderr (`[ocu]` lines), or the raw JSON-RPC exchange when
+        Output from stderr (`[pi-computer-use]` / `[pi-chrome]` lines), or the raw JSON-RPC exchange when
         invoked from an MCP client. Redact anything sensitive.
       render: shell
 

@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest a new tool, CLI subcommand, or capability for ocu
+description: Suggest a new tool, CLI subcommand, or capability for pi-computer-use
 title: "[feature] "
 labels: ["enhancement"]
 body:
@@ -9,7 +9,7 @@ body:
       label: What problem are you trying to solve?
       description: |
         Describe the use case. "I want my LLM agent to be able to X but
-        currently ocu only does Y."
+        currently pi-computer-use only does Y."
     validations:
       required: true
 

@@ -1,6 +1,6 @@
 {
   "name": "pi-computer-use",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "macOS computer use for AI agents — control logged-in Chrome and native apps via Accessibility API and MCP",
   "author": {
     "name": "dhongz"

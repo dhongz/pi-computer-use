@@ -12,6 +12,6 @@
     "test:browser": "node test/browser.integration.mjs"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   }
 }

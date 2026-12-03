@@ -6,7 +6,7 @@
   "type": "module",
   "keywords": ["pi-package"],
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   },
   "pi": {
     "extensions": ["./extensions"],
