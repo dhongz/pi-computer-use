@@ -30,7 +30,7 @@ Environment:
 
 Examples:
   $(basename "$0")
-  $(basename "$0") --version v0.1.0
+  $(basename "$0") --version v0.2.0
   INSTALL_DIR=/usr/local/bin $(basename "$0")
 EOF
 }

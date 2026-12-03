@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-01
+
 ### Added
 
 - Stateful v0.2 Computer Use API with structured app state, versioned refs,
@@ -15,6 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional `pi-chrome` MCP server, shared per-profile Chrome daemon, Pi Chrome
   Bridge MV3 extension, and Pi package adapter for browser-level control of
   claimed tabs in an existing Chrome profile without macOS global mouse events.
+
+### Changed
+
+- CI runs on macOS 15 and 26 (macOS 14 runners were retired) with Node 24
+  GitHub Actions; `ws` updated to 8.23.
 
 ### Fixed
 
@@ -38,6 +45,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2026-05-22
 
+Released upstream as `ocu` in
+[nogu66/open-computer-use](https://github.com/nogu66/open-computer-use).
+
 ### Added
 
 - `ocu` executable: MCP stdio server and CLI in one binary.
@@ -60,5 +70,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - MCP wrappers auto-install the latest release to `~/.local/bin/ocu` when the binary is missing.
 - Release tarballs include `install.sh`.
 
-[Unreleased]: https://github.com/nogu66/open-computer-use/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/dhongz/pi-computer-use/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/dhongz/pi-computer-use/releases/tag/v0.2.0
 [0.1.0]: https://github.com/nogu66/open-computer-use/releases/tag/v0.1.0

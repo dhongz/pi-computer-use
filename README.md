@@ -27,7 +27,7 @@ From a checkout:
 
 ```bash
 ./scripts/install.sh              # latest GitHub Release (falls back to source build)
-./scripts/install.sh --version v0.1.0
+./scripts/install.sh --version v0.2.0
 ./scripts/install.sh --from-source  # SwiftPM build only
 ```
 

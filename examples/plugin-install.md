@@ -17,7 +17,7 @@ From a checkout:
 
 ```bash
 ./scripts/install.sh
-./scripts/install.sh --version v0.1.0
+./scripts/install.sh --version v0.2.0
 ./scripts/install.sh --from-source   # SwiftPM only
 ```
 
